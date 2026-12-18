@@ -12,31 +12,39 @@
 
 ## 关于我 · About
 
-> **从 0 到 1 拆解 AI Agent，用前端工程化的方式把它讲清楚。**
-> *Reverse-engineering AI agents from scratch, and explaining them the frontend-engineering way.*
+> **把 AI Agent 的对话留在本地，读自己的源码，造自己的轮子。**
+> *Keep AI agent conversations local. Read the source. Build the thing.*
 
-我是一名前端工程师，日常在 **TypeScript / Vue / React** 里打滚，业余时间基本都花在拆解 AI Agent 的源码上。
-`build-claude-code` 是我把这个过程完整写下来的项目——不讲玄学，只讲它到底怎么跑起来的。
+我是一名前端工程师，日常在 **TypeScript / Vue / React** 里打滚，业余时间基本都花在拆解 AI Agent 和做本地优先的开发者工具上。
 
 I'm a frontend engineer working mostly in **TypeScript / Vue / React**. Outside of work I spend my time
-taking AI agents apart and writing down how they actually work. No hand-waving — just the source.
+taking AI agents apart and building local-first developer tools.
 
 <br />
 
-## 技术栈 · Tech Stack
+## 旗舰项目 · Flagship Project
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,nodejs,vite,java,git,github,vscode&theme=dark" alt="tech stack" />
-</div>
+### [Agent Archive](https://github.com/OPBR/agent-archive)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-</div>
+本地优先的开源 AI coding-agent 对话归档与搜索工具。支持 Claude Code、Codex、Cursor、Grok Build、Antigravity 等 agent，提供全文搜索、统一时间线和 Markdown 导出——无云端、无遥测、不修改源日志。
+
+*Local-first, open-source archive for AI coding-agent conversations. Search and export Claude Code, Codex, Cursor, Grok Build, Antigravity and more — no cloud, no telemetry, no writes to source logs.*
+
+[![Release](https://img.shields.io/github/v/release/OPBR/agent-archive?include_prereleases&label=release)](https://github.com/OPBR/agent-archive/releases)
+[![Docs](https://img.shields.io/badge/docs-archive.opbr.xyz-5B5BD6)](https://archive.opbr.xyz/)
+[![License](https://img.shields.io/github/license/OPBR/agent-archive)](https://github.com/OPBR/agent-archive/blob/main/LICENSE)
+
+```powershell
+# Windows
+winget install --id OPBR.AgentArchive -e
+```
+
+```bash
+# macOS
+brew install --cask opbr/tap/agent-archive
+```
+
+[文档](https://archive.opbr.xyz/) · [下载](https://archive.opbr.xyz/download) · [Releases](https://github.com/OPBR/agent-archive/releases)
 
 <br />
 
@@ -44,17 +52,35 @@ taking AI agents apart and writing down how they actually work. No hand-waving �
 
 | 项目 Project | 简介 Description | 技术 |
 | :--- | :--- | :--- |
+| **[agent-archive](https://github.com/OPBR/agent-archive)** | 本地优先的 AI coding-agent 对话归档与搜索<br />*Local-first archive and search for AI coding-agent conversations* | `TypeScript` `Rust` |
 | **[build-claude-code](https://github.com/OPBR/build-claude-code)** | 从 0 到 1 构建 Claude Code（学习版）<br />*Build Claude Code from scratch, as a learning project* | `TypeScript` |
-| **[multi-table](https://github.com/OPBR/multi-table)** | 多维表格，同时支持 Vue / React 版本<br />*Multi-dimensional table for both Vue and React* | `TypeScript` |
-| **[vite-plugin-typed-env](https://github.com/OPBR/vite-plugin-typed-env)** | 自动生成类型 + 运行时校验的环境变量插件<br />*Typed env vars for Vite with runtime validation* | `TypeScript` |
-| **[vite-plugin-build-time](https://github.com/OPBR/vite-plugin-build-time)** | 把构建时间注入 meta 标签<br />*Inject build time into the meta tag* | `TypeScript` |
-| **[chat-composer](https://github.com/OPBR/chat-composer)** | 对话式输入组件<br />*A chat composer component* | `TypeScript` |
-| **[opbr-skills](https://github.com/OPBR/opbr-skills)** | AI Agent 技能集<br />*Agent skills collection* | — |
+| **[sys2sys](https://github.com/OPBR/sys2sys)** | Windows 与 macOS 之间的局域网双向远程控制<br />*LAN-only encrypted remote control between Windows and macOS* | `TypeScript` `Rust` |
 
 <div align="center">
+  <a href="https://github.com/OPBR/agent-archive">
+    <img src="https://img.shields.io/github/stars/OPBR/agent-archive?style=for-the-badge&logo=github&label=agent-archive&color=6366F1" alt="agent-archive stars" />
+  </a>
   <a href="https://github.com/OPBR/build-claude-code">
     <img src="https://img.shields.io/github/stars/OPBR/build-claude-code?style=for-the-badge&logo=github&label=build-claude-code&color=6366F1" alt="build-claude-code stars" />
   </a>
+</div>
+
+<br />
+
+## 技术栈 · Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,nodejs,vite,rust,java,git,github,vscode&theme=dark" alt="tech stack" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 </div>
 
 <br />
@@ -79,7 +105,6 @@ taking AI agents apart and writing down how they actually work. No hand-waving �
 
 ## 联系 · Connect
 
-<!-- 把下面的 mailto 和链接换成你自己的： -->
 <div align="center">
   <a href="https://github.com/OPBR">
     <img src="https://img.shields.io/badge/GitHub-OPBR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
