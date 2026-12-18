@@ -15,56 +15,56 @@
     <text x="34" y="34" font-size="12" font-weight="700" letter-spacing="1.4" fill="#8b9dc3">语言分布 · LANGUAGES</text>
     <g>
       <circle cx="138" cy="120" r="66" fill="none" stroke="#f1e05a" stroke-width="26"
-        stroke-dasharray="162.95 251.74" stroke-dashoffset="0.00"
+        stroke-dasharray="160.78 253.91" stroke-dashoffset="0.00"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#3178c6" stroke-width="26"
-        stroke-dasharray="91.52 323.17" stroke-dashoffset="-162.95"
+        stroke-dasharray="95.30 319.39" stroke-dashoffset="-160.78"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#41b883" stroke-width="26"
-        stroke-dasharray="69.68 345.01" stroke-dashoffset="-254.47"
+        stroke-dasharray="67.88 346.81" stroke-dashoffset="-256.08"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#b07219" stroke-width="26"
-        stroke-dasharray="40.09 374.60" stroke-dashoffset="-324.15"
+        stroke-dasharray="39.05 375.64" stroke-dashoffset="-323.96"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#663399" stroke-width="26"
-        stroke-dasharray="24.97 389.72" stroke-dashoffset="-364.24"
+        stroke-dasharray="24.43 390.26" stroke-dashoffset="-363.01"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#dea584" stroke-width="26"
-        stroke-dasharray="11.75 402.94" stroke-dashoffset="-389.21"
+        stroke-dasharray="13.47 401.22" stroke-dashoffset="-387.44"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#e34c26" stroke-width="26"
-        stroke-dasharray="8.03 406.66" stroke-dashoffset="-400.96"
+        stroke-dasharray="7.82 406.87" stroke-dashoffset="-400.92"
         transform="rotate(-90 138 120)"/>
     <circle cx="138" cy="120" r="66" fill="none" stroke="#475569" stroke-width="26"
-        stroke-dasharray="5.70 408.99" stroke-dashoffset="-408.99"
+        stroke-dasharray="5.95 408.74" stroke-dashoffset="-408.74"
         transform="rotate(-90 138 120)"/>
-      <text x="138" y="116" text-anchor="middle" font-size="26" font-weight="800" fill="#e2e8f0">14</text>
+      <text x="138" y="116" text-anchor="middle" font-size="26" font-weight="800" fill="#e2e8f0">16</text>
       <text x="138" y="138" text-anchor="middle" font-size="11" fill="#8b9dc3">种语言</text>
     </g>
     <g>
       <rect x="320" y="67" width="12" height="12" rx="3" fill="#f1e05a"/>
       <text x="342" y="78" font-size="14.5" font-weight="600" fill="#e2e8f0">JavaScript</text>
-      <text x="550" y="78" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">39.3%</text>
+      <text x="550" y="78" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">38.8%</text>
     </g><g>
       <rect x="320" y="107" width="12" height="12" rx="3" fill="#3178c6"/>
       <text x="342" y="118" font-size="14.5" font-weight="600" fill="#e2e8f0">TypeScript</text>
-      <text x="550" y="118" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">22.1%</text>
+      <text x="550" y="118" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">23.0%</text>
     </g><g>
       <rect x="320" y="147" width="12" height="12" rx="3" fill="#41b883"/>
       <text x="342" y="158" font-size="14.5" font-weight="600" fill="#e2e8f0">Vue</text>
-      <text x="550" y="158" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">16.8%</text>
+      <text x="550" y="158" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">16.4%</text>
     </g><g>
       <rect x="320" y="187" width="12" height="12" rx="3" fill="#b07219"/>
       <text x="342" y="198" font-size="14.5" font-weight="600" fill="#e2e8f0">Java</text>
-      <text x="550" y="198" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">9.7%</text>
+      <text x="550" y="198" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">9.4%</text>
     </g><g>
       <rect x="600" y="67" width="12" height="12" rx="3" fill="#663399"/>
       <text x="622" y="78" font-size="14.5" font-weight="600" fill="#e2e8f0">CSS</text>
-      <text x="830" y="78" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">6.0%</text>
+      <text x="830" y="78" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">5.9%</text>
     </g><g>
       <rect x="600" y="107" width="12" height="12" rx="3" fill="#dea584"/>
       <text x="622" y="118" font-size="14.5" font-weight="600" fill="#e2e8f0">Rust</text>
-      <text x="830" y="118" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">2.8%</text>
+      <text x="830" y="118" text-anchor="end" font-size="14.5" font-weight="700" fill="#8b9dc3">3.2%</text>
     </g><g>
       <rect x="600" y="147" width="12" height="12" rx="3" fill="#e34c26"/>
       <text x="622" y="158" font-size="14.5" font-weight="600" fill="#e2e8f0">HTML</text>
